@@ -1,0 +1,14 @@
+{
+  "name": "nazar-vision-app",
+  "version": "1.0.1",
+  "private": true,
+  "description": "نظر — فحص نظر منزلي تقديري وتمارين راحة للعين، ملف واحد يعمل بدون إنترنت. Nazar — offline home vision screening and eye-comfort exercises in one file.",
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "test": "node test.mjs"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^23.0.0"
+  }
+}
